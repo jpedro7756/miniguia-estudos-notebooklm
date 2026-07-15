@@ -105,7 +105,11 @@ Autossuperação: processo de buscar evoluir continuamente, superando os própri
 
 "Faça um resumo dos principais aprendizados sobre desenvolvimento pessoal apresentados por David Goggins."
 
+## 📚 NotebookLM
 
+Acesse o caderno temático desenvolvido sobre Desenvolvimento Pessoal com David Goggins:
+
+https://notebooklm.google.com/notebook/d6b68547-ef43-4075-b115-0ab005648325
 
 
 
