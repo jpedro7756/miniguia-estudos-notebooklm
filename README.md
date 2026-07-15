@@ -10,7 +10,9 @@ Os principais objetivos deste caderno são:
 
 CURADORIA DE FONTES: Lista de algumas fontes de texto utilizadas:
 https://www.nathanflear.co.uk/the-ultramarathon-mindset/
+
 https://blog.ripplefoundation.ca/cant-hurt-me-master-your-mind-and-defy-the-odds/
+
 https://gfunnel.com/view-post/unlocking-inner-strength-the-david
 
 ENGENHARIA DE PROMPTS E "CICATRIZES":
